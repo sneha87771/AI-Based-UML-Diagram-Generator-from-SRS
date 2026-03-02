@@ -1,0 +1,12 @@
+@startuml
+
+class Course
+class Student {
+   ID
+}
+class Teacher
+
+Student --> Course : enrolls
+Teacher --> Course : teaches
+
+@enduml
